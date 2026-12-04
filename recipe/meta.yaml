@@ -1,13 +1,13 @@
 {% set name = "micromagnetictests" %}
-{% set version = "0.64.0" %}
+{% set version = "0.64.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 80d67607607dc606b4c904dec9eb7a78bcc2c598b4d90415505d68cdf8045982
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: b0c34b516df31aa5fdd5c586b6c530306e573afd63495f2d43a3559816063ccc
 
 build:
   noarch: python
